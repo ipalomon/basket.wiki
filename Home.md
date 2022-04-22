@@ -3,6 +3,8 @@ ask product The client ask for one producto. If this product exist show this fea
  when ask quantity this app check the stock
  when the user select one delivery show price and time of delivery. MENU WHITCH THREE COMPANI AND SHOW DATA DELIVERI AN PRICE WEHEN THE USER SELECT ONE AAD TO TOTAL
  total
+# NOTE
+The user and product are defined by dummy data.
 # Define core of problem MODEL
 MODEL Basket
 * basketId
@@ -10,9 +12,6 @@ MODEL Basket
 * Object producto
 * Object VAT 
 * Object delivery
-
-# NOTE
-The user and product are defined by dummy data.
 
 
 MODEL Delivery
