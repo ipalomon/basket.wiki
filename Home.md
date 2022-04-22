@@ -11,6 +11,9 @@ MODEL Basket
 * Object VAT 
 * Object delivery
 
+# NOTE
+The user and product are defined by dummy data.
+
 
 MODEL Delivery
 
