@@ -5,30 +5,38 @@ ask product The client ask for one producto. If this product exist show this fea
  total
 # Define core of problem MODEL
 MODEL Basket
-
-	Object producto
-	Object VAT 
-	Object delivery
+* basketId
+* userId
+* Object producto
+* Object VAT 
+* Object delivery
 
 
 MODEL Delivery
 
-	 company (SEUR, TXT ....)
-	 price
-	 typeDelivery (Express 24h, Normal 2 days ...)
+* company (SEUR, TXT ....)
+* price
+* typeDelivery (Express 24h, Normal 2 days ...)
 
 MODEL producto
 
-	Integer quantity
-	Double price
-	Double discount
-	Integer Stock.
+* Integer quantity
+* Double price
+* Double discount
+* Integer Stock.
 
 MODEL Vat
 
-	vatId 
-	typeVat (21, 10, 4, 6)
+* vatId 
+* typeVat (21, 10, 4, 6)
 
 MODEL Paiment
 
-	TypePay (Tranferencia, Tarjeta)
+* TypePay (Tranferencia, Tarjeta)
+
+MODEL User
+* id
+* name
+* surname
+* cardId
+
