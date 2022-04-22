@@ -11,7 +11,7 @@ MODEL Basket
 	Object delivery
 
 
-MODELO Delivery
+MODEL Delivery
 
 	 company (SEUR, TXT ....)
 	 price
