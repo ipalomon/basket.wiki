@@ -1,5 +1,5 @@
 # Define DOMINE 
-For the general utilities and services stored in com.company.serviceas and com.company.utils
+For the general utilities and services stored in **com.company.serviceas and com.company.utils**
 For each domine of problem define separate domines for example User have your domine with below estructure
 
 ### Package com.company.basket
