@@ -1,3 +1,5 @@
+# Abstract
+ Before load view load the users and products and delivery stored in array list.
 # Define the problem (DRAF):
 * ask product
 ** If this product exist show this features (Price and ask de quantity) 
