@@ -1,14 +1,11 @@
 # Abstract
  Before load view load the users and products and delivery stored in array list.
 # Define the problem (DRAF):
-* ask product
-** If this product exist show this features (Price and ask de quantity) 
 
-* ask quantity 
-** this app check the stock
-* user select one delivery 
-** show price and time of delivery.
-* Calculate total
+Menu with products list and option exit this program
+When user choice one product the list product the app show price and one fielt input quatity
+when user type this quantity the program show total amunt.
+
 # NOTE
 The user and product are defined by dummy data.
 # Define core of problem MODEL
