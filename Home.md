@@ -1,4 +1,4 @@
-# Define the problem:
+# Define the problem (DRAF):
 * ask product
 ** If this product exist show this features (Price and ask de quantity) 
 
