@@ -7,7 +7,7 @@ When user choice one product the list product the app show price and one fielt i
 when user type this quantity the program show total amunt.
 
 # NOTE
-The user and product are defined by dummy data.
+The user and products are defined by dummy data.
 # Define core of problem MODEL
 MODEL Basket
 * basketId
