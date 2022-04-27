@@ -11,7 +11,7 @@ Carrito Menú principal
 
 	1. Listado productos
 	2. Ver Carrito
-	3. Productos Usuario.
+	3. Productos Comprados por el Usuario.
 	3. Salir. 								// Regresa al menú anterior.
 
 	Opción 1. Se muestra un listado de productos .
