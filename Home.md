@@ -1,3 +1,17 @@
+# Meeting rules
+* Time - 20 minutes
+* Resume the progress and status of previous tasks
+* Define new tasks
+* For each task assign a responsible person
+* Set a due date for each task
+* Determine object of the next meeting
+* Make resumen of the meeting:
+  1. Date and time of the meeting
+  2. Persons present at the meeting
+  3. list of tasks:
+     task - responsible person - due date - status
+
+
 # Abstract
  Before load view load the users and products and delivery stored in array list.
 # Define the problem (DRAF):
