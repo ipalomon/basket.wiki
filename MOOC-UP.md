@@ -29,9 +29,10 @@ When the user selects an item from the list, the following is displayed:
 * Product name
 * Product description.
 * Price of the product.
-* Quantity // Default 1 No appers until user type quatity
-1 Option to add to cart. // Display 1 product added to cart
-2 Return
+* Quantity // Default 1
+1 To corret the quantity // Display the input quantity
+2 Option to add to cart. 
+3 Return // To the product list
 
 To Add to cart the quantity must be equal to or greater than 1.
 
@@ -40,10 +41,9 @@ Option 2. The content of the cart is displayed.
 List of products that will contain:
 * Name of product.
 * Amount
-* Amount
 1. Delete
 At the end of the list the option to buy
 2. Pay
 
-If the user chooses 1, the product is deleted and the screen is reloaded.
+If the user chooses 1, the product is deleted and return the product list.
 If the user chooses 2, the products are added to the user and removed from the cart.
