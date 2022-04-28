@@ -72,6 +72,15 @@ For each domine of problem define separate domines for example User have your do
 * com.company.basket.util
 * com.company.basket.test
 
+### Package com.company.user
+ 
+* com.company.user.controller
+* com.company.user.frontcontroller
+* com.company.user.model
+* com.company.user.services
+* com.company.user.util
+* com.company.user.test
+
 ### Package com.company.shop
  
 * com.company.shop.controller
