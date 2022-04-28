@@ -7,7 +7,7 @@ Development menu. This Menu is used for Test and Preproduction.
 2. Pre-production.
 3. Exit. // Return control to the OS.
 
-Cart Main Menu if selected 1 Or Test Cart Main Menu 
+Cart Main Menu if selected 1 Test Cart Main Menu 
 
 1. Product list
 2. View Cart
