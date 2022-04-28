@@ -31,11 +31,10 @@ MODEL Basket
 * Total
 
 MODEL producto
-
 * productId
+* name
+* description
 * Double price
-* Double discount
-* Integer Stock.
 
 MODEL User
 * userId
