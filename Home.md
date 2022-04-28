@@ -27,37 +27,20 @@ MODEL Basket
 * basketId
 * userId
 * Object producto
-* Object VAT 
-* Object delivery
-
-
-MODEL Delivery
-
-* company (SEUR, TXT ....)
-* price
-* typeDelivery (Express 24h, Normal 2 days ...)
+* Quantity
+* Total
 
 MODEL producto
 
-* Integer quantity
+* productId
 * Double price
 * Double discount
 * Integer Stock.
 
-MODEL Vat
-
-* vatId 
-* typeVat (21, 10, 4, 6)
-
-MODEL Paiment
-
-* TypePay (Tranferencia, Tarjeta)
-
 MODEL User
-* id
+* userId
 * name
 * surname
-* cardId
 
 # Define DOMINE 
 For the general utilities and services stored in **com.company.serviceas and com.company.utils**
