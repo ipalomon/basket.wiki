@@ -3,7 +3,7 @@ MOOC UP Objective Version 1.0
 
 Development menu. This Menu is used for Test and Preproduction.
 
-1. Quiz.
+1. Test.
 1. Pre-production.
 1. Exit. // Return control to the OS.
 
@@ -29,8 +29,9 @@ When the user selects an item from the list, the following is displayed:
 * Product name
 * Product description.
 * Price of the product.
-* Quantity // Default 1
-* Option to add to cart.
+* Quantity // Default 1 No appers until user type quatity
+1 Option to add to cart. // Display 1 product added to cart
+2 Return
 
 To Add to cart the quantity must be equal to or greater than 1.
 
