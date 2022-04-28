@@ -1,46 +1,48 @@
-MOOC UP Objetivo Versión 1.0
+MOOC UP Objective Version 1.0
 ----------------------------
 
-Menú desarrollo. Este Menú se utiliza para Test y Preproducción.
+Development menu. This Menu is used for Test and Preproduction.
 
-	1. Test.
-	2. Pre producción.
-	3. Salir. 								// Devuelve el control al SO.
+1. Quiz.
+1. Pre-production.
+1. Exit. // Return control to the OS.
 
-Carrito Menú principal
+Cart Main Menu
 
-	1. Listado productos
-	2. Ver Carrito
-	3. Productos Comprados por el Usuario.
-	3. Salir. 								// Regresa al menú anterior.
+1. Product list
+2. View Cart
+3. Products Purchased by the User.
+4. Exit. // Return to the previous menu.
 
-	Opción 1. Se muestra un listado de productos .
+Option 1. A list of products is displayed.
 
-		1. Coche
-		2. Bicicleta.
-		3. Patinete.
-		4. Lancha.
-		5. Volver.  						// Regresa la menú anterior.
+1. car
+2. Bicycle.
+3. Scooter.
+4. Boat.
+5. Return. // Return the previous menu.
+***
 
-		Cuando el usuario selecciona un elemento de la lista se muestra lo siguiente:
 
-		- Nombre del producto
-		- Descripción del producto.
-		- Precio del producto.
-		- Cantidad 						// Por defecto 1
-		- Opción de añadir al Carrito.
+When the user selects an item from the list, the following is displayed:
 
-		Para Añadir al carrito la cantidad tiene que ser igual o mayor de 1.
+* Product name
+* Product description.
+* Price of the product.
+* Quantity // Default 1
+* Option to add to cart.
 
-	Opción 2. Se muestra el contenido del carrito.
+To Add to cart the quantity must be equal to or greater than 1.
 
-		Lista de productos que contendrá:
-			- Nombre de Producto.
-			- Cantidad
-			- Importe
-			1. Eliminar
-		Al final de la lista la opción de comprar	
-			2. Pagar
+Option 2. The content of the cart is displayed.
 
-		Si el usuario escoge 1 se elimina el producto y se recarga la pantalla.
-		Si el usuario escoge 2 se añaden los productos al usuario y se eliminan del carrito.
+List of products that will contain:
+* Name of product.
+* Amount
+* Amount
+1. Delete
+At the end of the list the option to buy
+2. Pay
+
+If the user chooses 1, the product is deleted and the screen is reloaded.
+If the user chooses 2, the products are added to the user and removed from the cart.
