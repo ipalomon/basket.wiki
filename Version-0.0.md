@@ -1,4 +1,4 @@
-Build
-
-Vista principal fuera del dominio
-I/O fuera del dominio
+Alcance buid packages
+For what define the architecture MVC for domain
+Wath
+How
