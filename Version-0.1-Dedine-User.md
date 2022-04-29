@@ -1,1 +1,6 @@
-Define domain User
+# Define domain User
+
+userId
+name
+surname
+Basket
