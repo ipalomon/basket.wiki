@@ -11,9 +11,6 @@
   3. list of tasks:
      task - responsible person - due date - status
 
-
-# Abstract
- Before load view load the users and products and delivery stored in array list.
 # Define the problem (DRAF):
 
 Menu with products list and option exit this program
