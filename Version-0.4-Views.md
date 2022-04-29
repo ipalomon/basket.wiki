@@ -1,4 +1,4 @@
-## Create the menus
+# Create the menus
 * Main menu
 * Product list
 * Product detail
