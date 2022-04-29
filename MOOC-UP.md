@@ -1,7 +1,7 @@
-MOOC UP Objective Version 1.0
+# MOOC UP Objective Version 1.0
 ----------------------------
 
-Development menu. This Menu is used for Test and Preproduction.
+### Development menu. This Menu is used for Test and Preproduction.
 
 1. Test.
 2. Dev.
@@ -10,7 +10,7 @@ Development menu. This Menu is used for Test and Preproduction.
 Chose option?
 if option 1 go test else if 2 go Dev else exit.
 
-Cart Main Menu if selected 1 Test Cart Main Menu 
+Cart Main Menu Dev NOTE: the dev is equal test menu
 
 1. Product list
 2. View Cart
@@ -19,7 +19,7 @@ Cart Main Menu if selected 1 Test Cart Main Menu
 
 Chose option?
 For example Option 1. A list of products is displayed.
-
+### Menu Product List
 1. car
 2. Bicycle.
 3. Scooter.
@@ -29,12 +29,12 @@ For example Option 1. A list of products is displayed.
 Chose option from the product list?
 
 When the user selects an item from the list, the following is displayed: Product detail.
-
+### Menu Product detail
 * Product name
 * Product description.
 * Price of the product.
 * Quantity // Default 1
-1 To corret the quantity // Display the input quantity
+1 input the quantity
 2 Option to add to cart. 
 3 Return // To the product list
 
@@ -44,6 +44,7 @@ Option 1 Quantity match be greader or equal 1 when retur increase Total (price+q
 
 Option 2. Add this product to the content of the cart is displayed.
 
+### Menu Cart
 List of products that will contain:
 * Name of product.
 * Amount
