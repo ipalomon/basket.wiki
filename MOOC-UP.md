@@ -1,17 +1,12 @@
 # MOOC UP Objective Version 1.0
 ----------------------------
 
-### Development menu. This Menu is used for Test and Preproduction.
-
-1. Test.
-2. Dev.
-3. Exit. // Return control to the OS.
-
 Chose option?
 if option 1 go test else if 2 go Dev else exit.
 
 Cart Main Menu Dev NOTE: the dev is equal test menu
 
+0. Test
 1. Product list
 2. View Cart
 3. Products Purchased by the User.
