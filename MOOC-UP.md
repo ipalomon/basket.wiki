@@ -6,6 +6,7 @@ if option 1 go test else if 2 go Dev else exit.
 
 Cart Main Menu Dev NOTE: the dev is equal test menu
 
+### Main Menu
 0. Test
 1. Product list
 2. View Cart
