@@ -1,0 +1,1 @@
+Define domain User
