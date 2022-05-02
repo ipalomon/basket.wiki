@@ -3,4 +3,4 @@
 * Main menu
 * Product list
 * Product detail
-* Cart
+* Basket
