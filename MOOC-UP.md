@@ -52,3 +52,4 @@ If the user chooses 1, the product is deleted and return the product list.
 If the user chooses 2, the products are added to the user and removed from the cart.
 
 [Version 0.0](https://github.com/ipalomon/basket/wiki/Version-0.0-Create-structure-folders-proyect)
+[Version 0.1](https://github.com/ipalomon/basket/wiki/Version-0.2-Define-Product)
