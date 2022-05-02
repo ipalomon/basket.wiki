@@ -44,39 +44,39 @@ For each domine of problem define separate domines for example User have your do
 
 ### Package com.company.basket
  
-* com.company.basket.controller
-* com.company.basket.frontcontroller
-* com.company.basket.model
-* com.company.basket.services
-* com.company.basket.util
-* com.company.basket.test
+* app.basket.controller
+* app.basket.frontcontroller
+* app.basket.model
+* app.basket.services
+* app.basket.util
+* app.basket.test
 
 ### Package com.company.user
  
-* com.company.user.controller
-* com.company.user.frontcontroller
-* com.company.user.model
-* com.company.user.services
-* com.company.user.util
-* com.company.user.test
+* app.user.controller
+* app.user.frontcontroller
+* app.user.model
+* app.user.services
+* app.user.util
+* app.user.test
 
 ### Package com.company.shop
  
-* com.company.shop.controller
-* com.company.shop.frontcontroller
-* com.company.shop.model
-* com.company.shop.services
-* com.company.shop.util
-* com.company.shop.test
+* app.shop.controller
+* app.shop.frontcontroller
+* app.shop.model
+* app.shop.services
+* app.shop.util
+* app.shop.test
 
 ### Package com.company.product
  
-* com.company.product.controller
-* com.company.product.frontcontroller
-* com.company.product.model
-* com.company.product.services
-* com.company.product.util
-* com.company.product.test
+* app.product.controller
+* app.product.frontcontroller
+* app.product.model
+* app.product.services
+* app.product.util
+* app.product.test
 
 
 
