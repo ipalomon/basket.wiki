@@ -60,14 +60,6 @@ For each domine of problem define separate domines for example User have your do
 * app.user.util
 * app.user.test
 
-### Package app.shop
- 
-* app.shop.controller
-* app.shop.frontcontroller
-* app.shop.model
-* app.shop.services
-* app.shop.util
-* app.shop.test
 
 ### Package app.product
  
