@@ -1,9 +1,9 @@
-Define domain Cart
+Define domain Basket
 
-1. - Define class Cart
+1. - Define class Basket
 Whith follow fields 
 
-* cartId
+* basketId
 * userId
 * products // List of products
 * Amount   // Total of product price and quatity.
