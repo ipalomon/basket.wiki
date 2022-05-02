@@ -42,7 +42,7 @@ MODEL User
 For the general utilities and services stored in **com.company.serviceas and com.company.utils**
 For each domine of problem define separate domines for example User have your domine with below estructure
 
-### Package com.company.basket
+### Package app.basket
  
 * app.basket.controller
 * app.basket.frontcontroller
@@ -51,7 +51,7 @@ For each domine of problem define separate domines for example User have your do
 * app.basket.util
 * app.basket.test
 
-### Package com.company.user
+### Package app.user
  
 * app.user.controller
 * app.user.frontcontroller
@@ -60,7 +60,7 @@ For each domine of problem define separate domines for example User have your do
 * app.user.util
 * app.user.test
 
-### Package com.company.shop
+### Package app.shop
  
 * app.shop.controller
 * app.shop.frontcontroller
@@ -69,7 +69,7 @@ For each domine of problem define separate domines for example User have your do
 * app.shop.util
 * app.shop.test
 
-### Package com.company.product
+### Package app.product
  
 * app.product.controller
 * app.product.frontcontroller
