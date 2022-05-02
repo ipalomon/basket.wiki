@@ -1,5 +1,5 @@
 # Challenge
-* Alcance: buid packages
-* For what: define the architecture MVC for domain
-* Wath:
-* How:
+* Alcance: buid the packages
+* For what: Define tree baset in de domain structure
+* Wath: Create a new package
+* How: With InteligentIdea User Interface.
