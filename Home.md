@@ -22,7 +22,8 @@ when user type this quantity the program show total amunt.
 * Version 0.0 Folder structure MVC and packages
 * Version 0.1 Define three basic clases User, Product and Basket
 * Version 0.2 Define the unique view out of Domine. Manage of Input Output and send, recieve the request and response
-* Version 0.3 Define basics methos for buy.
+* Version 0.3 Define basics data structure: Each User has a list of product shopped. 
+* Version 0.3.1 Define basics methos for show product list and buy.
 
 
 
