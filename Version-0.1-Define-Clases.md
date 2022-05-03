@@ -17,8 +17,6 @@ Define domain product
 
 Define domain Basket
 
-Whith follow fields 
-
 * basketId
 * userId
 * products // List of products
