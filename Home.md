@@ -38,37 +38,6 @@ MODEL User
 * name
 * surname
 
-# Define DOMINE 
-For the general utilities and services stored in **com.company.serviceas and com.company.utils**
-For each domine of problem define separate domines for example User have your domine with below estructure
-
-### Package app.basket
- 
-* app.basket.controller
-* app.basket.frontcontroller
-* app.basket.model
-* app.basket.services
-* app.basket.util
-* app.basket.test
-
-### Package app.user
- 
-* app.user.controller
-* app.user.frontcontroller
-* app.user.model
-* app.user.services
-* app.user.util
-* app.user.test
-
-
-### Package app.product
- 
-* app.product.controller
-* app.product.frontcontroller
-* app.product.model
-* app.product.services
-* app.product.util
-* app.product.test
 
 
 
