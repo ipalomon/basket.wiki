@@ -1,0 +1,1 @@
+Define array and has map for each classe
