@@ -1,4 +1,4 @@
-# Define domain User
+# Define Classes
 
 1. - Define class User, product and basket
 Whith follow fields:
