@@ -1,0 +1,1 @@
+ into the each clases User and Product. Method fakeUser and fakeProduct. For the test define fakeBasket.
