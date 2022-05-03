@@ -1,14 +1,12 @@
 # Define domain User
 
-1. - Define class User
+1. - Define class User, product and basket
 Whith follow fields 
 
 * userId // Unique id
 * name   // String
 * surname // String
 * Basket // Object Basket with productos shopped
-
-2. - Create fields and getter & setters
 
 Define domain product
 
@@ -19,7 +17,6 @@ Define domain product
 
 Define domain Basket
 
-1. - Define class Basket
 Whith follow fields 
 
 * basketId
