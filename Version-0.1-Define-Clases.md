@@ -12,7 +12,7 @@ User
 
 Product
 
-* idProduct
+* productId 
 * name
 * description
 * price
