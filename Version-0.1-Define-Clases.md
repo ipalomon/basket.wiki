@@ -21,7 +21,6 @@ Basket
 
 * basketId
 * userId
-* products // List of products
-* Amount   // Total of product price and quatity.
+* HasMap   // key productId value quantity
 
 2. - Create fields and getter & setters
