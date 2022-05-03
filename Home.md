@@ -17,26 +17,10 @@ Menu with products list and option exit this program
 When user choice one product the list product the app show price and one fielt input quatity
 when user type this quantity the program show total amunt.
 
-# NOTE
-The user and products are defined by dummy data.
-# Define core of problem MODEL
-MODEL Basket
-* basketId
-* userId
-* Object producto
-* Quantity
-* Total
+# VERSIONS
 
-MODEL producto
-* productId
-* name
-* description
-* Double price
-
-MODEL User
-* userId
-* name
-* surname
+Version 0.0 Folder structure MVC and packages
+Version 0.1 Define three basic clases User, Product and Basket
 
 
 
