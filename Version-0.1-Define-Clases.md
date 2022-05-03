@@ -1,21 +1,23 @@
 # Define domain User
 
 1. - Define class User, product and basket
-Whith follow fields 
+Whith follow fields:
+
+User
 
 * userId // Unique id
 * name   // String
 * surname // String
 * Basket // Object Basket with productos shopped
 
-Define domain product
+Product
 
 * idProduct
 * name
 * description
 * price
 
-Define domain Basket
+Basket
 
 * basketId
 * userId
