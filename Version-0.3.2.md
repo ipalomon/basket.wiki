@@ -1,1 +1,0 @@
-Define basics data structure: Basket contais this productos for each user.
