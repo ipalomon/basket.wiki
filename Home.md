@@ -25,7 +25,7 @@ when user type this quantity the program show total amunt.
 * Version 0.4 Define Fake data into the each clases User and Product. Method fakeUser and fakeProduct. For the test define fakeBasket.
 * Version 0.4.1 Load Fake data.
 * Version 1.0 Define functions Add Basket
-* version 1.5 Implements View basket
+* [Version 1.5 Implements View basket](https://ignacio-palomo.atlassian.net/browse/BAS-16)
 * version 2.0 Implements BBDD
 
 
