@@ -24,7 +24,9 @@ when user type this quantity the program show total amunt.
 * Version 0.2 Define the unique view out of Domine. Manage of Input Output and send, recieve the request and response
 * Version 0.4 Define Fake data into the each clases User and Product. Method fakeUser and fakeProduct. For the test define fakeBasket.
 * Version 0.4.1 Load Fake data.
-* Version 1.0 Define functions Add Basket, Delete Basket
+* Version 1.0 Define functions Add Basket
+* version 1.5 Implements View basket
+* version 2.0 Implements BBDD
 
 
 
