@@ -27,15 +27,15 @@ when user type this quantity the program show total amunt.
 * Version 1.0 Define functions Add Basket
 * [Version 1.5 Implements View basket](https://ignacio-palomo.atlassian.net/browse/BAS-16)
 * version 2.0 Implements BBDD
- Migrate to maven
- Import JPA pligin (Perrito)
- Actualize pom.xml with h2 and ibernate dependecias
- Create folder resources via prject structore and add persistence.xml
- Crate tables in server H2
- Create entityManager in utilities for connection
+* *  Migrate to maven
+* *  Import JPA pligin (Perrito)
+* *  Actualize pom.xml with h2 and ibernate dependecias
+* *  Create folder resources via prject structore and add persistence.xml
+* *  Crate tables in server H2
+* *  Create entityManager in utilities for connection
 * version 2.5 Implements BBDD
-** Refactori entities
-** Refactory controlles
+* *  Refactori entities
+* *  Refactory controlles
 
 
 
