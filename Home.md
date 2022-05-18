@@ -36,6 +36,7 @@ when user type this quantity the program show total amunt.
 * version 2.5 Implements BBDD
 * *  Refactori entities
 * *  Refactory controlles
+* Version  2.6 Refactoring view witch try-catch
 
 
 
